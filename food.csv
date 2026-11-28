@@ -1,4 +1,144 @@
 Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg,Saturated_Fat_g,Caffeine_mg,Notes
+2026-12-02,21:23,Beverage,vita lemon tea,250,ml,108,0,0,0,0,0,label per 100ml: 43kcal; 0g fat; 0g sat fat; sugar 10.8g
+2026-12-02,18:55,Dinner,hairy gourd lean pork soup,2,bowl,70,4.5,0.4,25,0.5,0,節瓜瘦肉湯 連節瓜
+2026-12-02,18:55,Dinner,boiled okra,83,g,28,1.7,0.5,35,0.1,0,
+2026-12-02,18:55,Dinner,baby corn,33,g,12,0.7,0.2,3,0.0,0,粟米芯
+2026-12-02,18:55,Dinner,black pepper chicken roll low fat,27,g,35,5.5,0.3,8,0.4,0,雞扎肉
+2026-12-02,18:55,Dinner,mushroom,19,g,7,0.7,0.2,3,0.05,0,菇
+2026-12-02,18:55,Dinner,cucumber,19,g,3,0.2,0.1,4,0.0,0,青瓜
+2026-12-02,18:55,Dinner,chicken wing meat skinless boneless,28.2,g,45,7.5,0.3,5,0.7,0,雞翼x2 去皮去骨
+2026-12-02,18:55,Dinner,boiled choi sum,73.3,g,15,1.7,0.6,58,0.1,0,
+2026-12-02,18:55,Dinner,hairy gourd from soup,189.9,g,25,1.0,0.3,25,0.1,0,煲湯節瓜
+2026-12-02,18:55,Dinner,whitebait scrambled egg,137.1,g,185,18.0,1.5,40,3.5,0,白飯魚炒蛋; 蛋：白飯魚 50:50
+2026-12-02,18:55,Dinner,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,\~150g cooked
+2026-12-02,15:30,Beverage,coca cola coke zero,330,ml,1,0,0,0,0,32,Coca-Cola Zero Sugar; ~0 kcal; caffeine ~10mg/100ml
+2026-12-02,13:07,Lunch,boiled okra,69.3,g,23,1.4,0.4,29,0.05,0,
+2026-12-02,13:07,Lunch,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-02,13:07,Lunch,steamed garlic chicken breast skinless,186.5,g,205,43.3,0.8,14,1.3,0,去皮
+2026-12-02,13:07,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
+2026-12-02,11:20,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-02,11:40,Lunch,garden chia seed wheat sandwich bread,45,g,103,5.4,0.4,12.5,0.225,0,1 pieces; label per 100g 229kcal; protein 12g; total fat 2.9g; sat fat 0.5g; trans fat 0g; carbo 38.6g; dietary fibre 7.1g; sugar 0.7g; sodium 229mg; cholesterol 0mg
+2026-12-02,11:30,Lunch,garden chia seed wheat sandwich bread,45,g,103,5.4,0.4,12.5,0.225,0,1 pieces; label per 100g 229kcal; protein 12g; total fat 2.9g; sat fat 0.5g; trans fat 0g; carbo 38.6g; dietary fibre 7.1g; sugar 0.7g; sodium 229mg; cholesterol 0mg
+2026-12-02,11:20,Lunch,garden chia seed wheat sandwich bread,45,g,103,5.4,0.4,12.5,0.225,0,1 pieces; label per 100g 229kcal; protein 12g; total fat 2.9g; sat fat 0.5g; trans fat 0g; carbo 38.6g; dietary fibre 7.1g; sugar 0.7g; sodium 229mg; cholesterol 0mg
+2026-12-02,10:45,Snack,banana,1,piece,138,1.6,0.4,14,0.15,0,whole weight \~155g
+2026-12-02,09:55,Snack,seasoned tuna fish snack,2,piece,9.5,1.0,0.2,5,0.0,0,
+2026-12-02,08:20,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-02,08:20,Breakfast,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-02,08:20,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
+2026-12-02,08:20,Breakfast,envy apple,290,g,145,1,0.3,15,0,0,whole weight 290g; edible 250-260g
+2026-12-02,08:15,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-02,06:00,Beverage,vitasoy calci plus high protein soya milk,250,ml,112,10.0,0.4,425,0.75,0,label per 100ml: 45kcal; protein 4g; total fat 1.6g; sat fat 0.3; trans fat 0g; cholesterol 0mg;
+2026-12-02,03:45,Beverage,aquarius zero sports drink,500,ml,0,0,0,0,0,0,0 kcal; electrolytes only
+
+2026-12-01,20:30,Snack,konjac glucomannan jelly,2,piece,8,0.1,0.05,5,0,0,
+2026-12-01,19:17,Dinner,carrot from soup,175.9,g,60,1.4,0.4,53,0.15,0,煲湯紅蘿蔔
+2026-12-01,19:17,Dinner,steamed garlic chicken breast skinless,119.6,g,132,27.8,0.5,9,0.85,0,去皮
+2026-12-01,19:17,Dinner,tofu,47.9,g,35,4.0,0.8,70,0.4,0,
+2026-12-01,19:17,Dinner,boiled choi sum,87.6,g,18,2.0,0.8,70,0.1,0,
+2026-12-01,19:17,Dinner,soy sauce egg,13.8,g,20,1.7,0.2,10,0.5,0,滷水蛋
+2026-12-01,19:17,Dinner,mushroom mix,21.2,g,8,0.8,0.3,5,0.05,0,菇
+2026-12-01,19:17,Dinner,baby corn,14,g,5,0.3,0.1,2,0.0,0,粟米芯
+2026-12-01,19:17,Dinner,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,\~150g cooked
+2026-12-01,19:17,Dinner,hairy gourd carrot fish soup,3,bowl,90,4.5,0.4,25,0.4,0,合掌瓜紅蘿蔔魚湯
+2026-12-01,19:17,Dinner,boiled okra,120,g,40,2.5,0.7,51,0.1,0,
+2026-12-01,16:45,Snack,imuraya tofu dessert,200,g,124,4.0,0.6,50,0.6,0,label per 100g: 63kcal; protein 2.8g; total fat 1.7g; sat fat 0.2g; carbo 9.3g; sugar 8.1g; sodium 3.3mg
+2026-12-01,16:15,Snack,envy apple,280,g,138,1.1,0.3,13,0.1,0,whole weight
+2026-12-01,16:05,Snack,seasoned tuna fish snack,4,piece,9.5,1.0,0.2,5,0.0,0,
+2026-12-01,15:30,Beverage,coca cola coke zero,330,ml,1,0,0,0,0,32,Coca-Cola Zero Sugar; ~0 kcal; caffeine ~10mg/100ml
+2026-12-01,14:40,Lunch,boiled okra,70.6,g,24,1.5,0.4,30,0.05,0,
+2026-12-01,14:40,Lunch,steamed chicken breast with garlic skinless,127,g,140,29.5,0.6,10,0.9,0,去皮
+2026-12-01,14:40,Lunch,edamame,83,g,100,9.7,1.7,52,0.6,0,
+2026-12-01,14:40,Lunch,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-01,14:40,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
+2026-12-01,12:00,Snack,quinoa & germ morning toast,90,g,239,9.1,0.7,20,0.7,0,2 piece; label per 100g: 265kcal; protein 10.1g; total fat 4.9g; sat fat 0.79g
+2026-12-01,08:19,Breakfast,corn from soup,204.8,g,174,5.1,0.8,6,0.5,0,weighted edible part only
+2026-12-01,09:00,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-01,09:00,Breakfast,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-01,09:00,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
+2026-12-01,09:00,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-01,09:15,Breakfast,banana,1,piece,159,1.8,0.5,16,0.2,0,whole weight \~174g
+
+2026-11-30,21:00,Snack,salt and lemon candy,2,piece,26,0.0,0.0,5,0.0,0,約6.8g; label per 100g: 377kcal; protein 0.2g; total fat 0.2g; sat fat 0.1g
+2026-11-30,21:00,Snack,almond and fish with seasoned nori seaweed,25,g,128,8.2,0.9,178,0.9,0,1 serving; label per 25g: 128kcal; protein 8.2g; total fat 7.8g; sat fat 0.9g; calcium 177.5mg
+2026-11-30,21:00,Beverage,carlsberg 0.0 non-alcoholic beer,1,can,60,0,0,0,0,0,
+2026-11-30,19:00,Dinner,boiled okra,90.7,g,30,1.9,0.6,38,0.1,0,
+2026-11-30,19:00,Dinner,steamed garlic chicken breast skinless,113.7,g,125,26.5,0.5,9,0.8,0,去皮
+2026-11-30,19:00,Dinner,soy sauce egg,20.4,g,30,2.5,0.3,15,0.7,0,滷水蛋
+2026-11-30,19:00,Dinner,steamed eggplant with garlic,35.5,g,25,0.8,0.3,15,0.1,0,茄子
+2026-11-30,19:00,Dinner,boiled choi sum,90.5,g,19,2.1,0.8,72,0.1,0,
+2026-11-30,19:00,Dinner,jellyfish,16.1,g,8,1.5,0.3,20,0.0,0,海哲
+2026-11-30,19:00,Dinner,scallop,10.8,g,12,2.0,0.2,5,0.05,0,帶子
+2026-11-30,19:00,Dinner,fried tofu puff,13.0,g,35,2.5,0.4,25,0.4,0,豆仆
+2026-11-30,19:00,Dinner,winter melon with small amount ham,40,g,15,0.8,0.2,12,0.15,0,冬瓜+小量金華火腿碎
+2026-11-30,19:00,Dinner,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,\~150g cooked
+2026-11-30,19:00,Dinner,carrot potato lean pork soup,2,bowl,70,4.0,0.3,20,0.4,0,
+2026-11-30,19:00,Dinner,carrot from soup,half,bowl,35,0.8,0.3,30,0.1,0,煲湯紅蘿蔔半碗
+2026-11-30,17:45,Snack,lean pork from previous soup,41.2,g,70,12.5,0.5,5,0.9,0,前晚湯渣; 瘦肉
+2026-11-30,17:45,Snack,winter melon from previous soup,30,g,6,0.3,0.1,8,0.0,0,前晚湯渣
+2026-11-30,16:36,Snack,imuraya tofu dessert,200,g,124,4.0,0.6,50,0.6,0,label per 100g: 63kcal; protein 2.8g; total fat 1.7g; sat fat 0.2g; carbo 9.3g; sugar 8.1g; sodium 3.3mg
+2026-11-30,14:47,Lunch,baked chicken breast with pepper,239.7,g,264,53.0,1.2,18,1.7,0,only salt and pepper; skinless; \~110kcal/100g
+2026-11-30,14:30,Lunch,boiled okra,87.2,g,29,1.8,0.5,37,0.1,0,
+2026-11-30,14:30,Lunch,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-11-30,14:30,Beverage,americano,450,ml,5,0,0,0,0,50,2 beans; filtered
+2026-11-30,12:52,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
+2026-11-30,12:00,Snack,quinoa & germ morning toast,45,g,119,4.5,0.4,20,0.36,0,1 piece; label per 100g: 265kcal; protein 10.1g; total fat 4.9g; sat fat 0.79g
+2026-11-30,11:35,Snack,banana,1,piece,159,1.8,0.5,16,0.2,0,whole weight \~170g
+2026-11-30,09:45,Breakfast,quinoa & germ morning toast,45,g,119,4.5,0.4,20,0.36,0,1 piece; label per 100g: 265kcal; protein 10.1g; total fat 4.9g; sat fat 0.79g
+2026-11-30,08:30,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-11-30,08:30,Breakfast,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-11-30,08:30,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
+2026-11-30,08:30,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-11-30,08:30,Breakfast,envy apple,288,g,142,1.1,0.3,13,0.1,0,whole weight
+
+2026-11-29,21:00,Snack,almond and fish with seasoned nori seaweed,25,g,128,8.2,0.9,178,0.9,0,1 serving; label per 25g: 128kcal; protein 8.2g; total fat 7.8g; sat fat 0.9g; calcium 177.5mg
+2026-11-29,19:30,Dinner,boiled okra brought,80,g,27,1.7,0.5,34,0.1,0,自帶秋葵
+2026-11-29,19:30,Dinner,small portion spaghetti,60,g,85,3.0,0.3,10,0.3,0,小量意粉
+2026-11-29,19:30,Dinner,mashed potato no cream,40,g,35,0.8,0.2,8,0.2,0,小量薯蓉; 無cream部份
+2026-11-29,19:30,Dinner,garden grilled chicken salad no dressing,1,serving,180,28.0,1.2,50,0.8,0,田園烤雞沙律走醬; 雞胸為主+生菜青瓜粟米菠蘿車厘茄
+2026-11-29,19:30,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
+2026-11-29,12:48,Lunch,albacore tuna nigiri,2,piece,85,11.5,0.4,7,0.3,0,長鰭吞拿魚壽司x2
+2026-11-29,12:48,Lunch,tuna nigiri,2,piece,70,12.0,0.6,10,0.4,0,吞拿魚壽司x2
+2026-11-29,12:48,Lunch,cucumber maki,6,piece,144,4.2,0.5,18,0.2,0,青瓜卷x6
+2026-11-29,12:48,Lunch,crab stick maki,3,piece,80,3.5,0.4,12,0.4,0,蟹柳卷x3
+2026-11-29,12:48,Lunch,seared spanish mackerel with yuzu pepper,2,piece,90,14.0,0.5,12,0.8,0,灸燒柚子胡椒鰆魚壽司x2
+2026-11-29,12:48,Lunch,leftover udon from kid,40,g,50,1.5,0.2,5,0.1,0,小朋友食剩烏冬小量
+2026-11-29,12:48,Lunch,tea-boiled shrimp,2,piece,35,7.0,0.5,15,0.2,0,茶煮蒸蝦x2
+2026-11-29,12:48,Lunch,tea-boiled scallop,2,piece,50,8.0,0.6,15,0.2,0,茶煮蒸帶子x2
+2026-11-29,11:49,Snack,steamed sweet potato,92.8,g,80,1.5,0.4,25,0.1,0,
+2026-11-29,11:23,Snack,steamed sweet potato,54.1,g,47,0.9,0.2,15,0.05,0,
+2026-11-29,09:30,Breakfast,edamame,55.7,g,67,6.5,1.1,35,0.4,0,
+2026-11-29,09:30,Beverage,ucc instant coffee,350,ml,5,0,0,0,0,50,1.5 spoon; 117
+2026-11-29,07:10,Beverage,ucc instant coffee,350,ml,5,0,0,0,0,50,1.5 spoon; 117
+2026-11-29,07:10,Breakfast,quaker instant oatmeal,30,g,110,4.6,1.2,15,0.5,0,dry weight
+2026-11-29,07:10,Breakfast,black chia seed powder,1.7,g,14,0.5,0.2,17,0.1,0,1 coffee spoon
+2026-11-29,07:10,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-11-29,06:53,Snack,banana,1,piece,144,1.6,0.4,15,0.15,0,whole weight \~161.4g
+2026-11-29,05:10,Beverage,top soya organic extra rich soymilk no sugar,320,ml,131,12.2,1.0,32,0.96,0,label per 100ml: 41kcal; 3.8g protein; 2.0g total fat; 0.3g sat fat
+
+2026-11-28,21:00,Snack,salt and lemon candy,3,piece,38,0.0,0.0,8,0.0,0,約10.2g; label per 100g: 377kcal; protein 0.2g; total fat 0.2g; sat fat 0.1g
+2026-11-28,21:00,Snack,almond and fish with seasoned nori seaweed,25,g,128,8.2,0.9,178,0.9,0,1 serving; label per 25g: 128kcal; protein 8.2g; total fat 7.8g; sat fat 0.9g; calcium 177.5mg
+2026-11-28,20:30,Beverage,Hoegaarden,500,ml,210,2.0,0.1,15,0.0,0,500ml; 約4.9% alc; sat fat negligible
+2026-11-28,18:52,Dinner,winter melon lean pork soup,1,bowl,35,2.5,0.2,15,0.3,0,冬瓜瘦肉湯; 清湯
+2026-11-28,18:52,Beverage,top soya organic extra rich soymilk no sugar,320,ml,131,12.2,1.0,32,0.96,0,label per 100ml: 41kcal; 3.8g protein; 2.0g total fat; 0.3g sat fat
+2026-11-28,18:52,Dinner,spinach black fungus and chicken dumpling,100,g,149,7.5,1.0,40,1.6,0,eat 6pcs; 12 pcs per pack 200g; label per 100g: 149kcal; protein 7.5g; total fat 6.2g; sat fat 1.6g
+2026-11-28,18:52,Dinner,fried egg,1,piece,90,6.5,0.9,25,1.8,0,
+2026-11-28,18:52,Dinner,boiled okra,109.2,g,37,2.3,0.7,46,0.1,0,
+2026-11-28,18:52,Dinner,dried noodle,60,g,214,10.5,0.6,20,0.36,0,1個; 1包300g共5個; label per 100g: 357kcal; protein 17.5g; total fat 1.9g; sat fat 0.6g
+2026-11-28,18:52,Dinner,choi sum and minced pork in fish soup,1,serving,80,6.0,0.8,30,0.8,0,菜心+肉碎; 無計麵同餃子
+2026-11-28,18:52,Dinner,leftover noodle from kid,30,g,50,1.5,0.2,5,0.1,0,小朋友食剩小許
+2026-11-28,15:10,Snack,yamato-ya coffee chocolate sand,1,piece,102,1.3,0.4,10,2.8,0,朋友請; label per piece 102kcal; protein 1.3g; fat 6.2g; 估算sat fat \~2.8g
+2026-11-28,15:10,Snack,banana,1,piece,144,1.6,0.4,15,0.15,0,whole weight \~161.4g
+2026-11-28,12:52,Lunch,boiled okra,57.7,g,19,1.2,0.3,24,0.05,0,
+2026-11-28,12:52,Lunch,edamame,43.5,g,52,5.1,0.9,28,0.3,0,
+2026-11-28,12:52,Lunch,stir-fried cucumber shrimp egg,114.4,g,130,14.0,1.3,40,2.2,0,青瓜33.5g+蝦仁47.4g+蛋33.5g
+2026-11-28,12:52,Lunch,boiled choi sum,52.2,g,11,1.2,0.5,40,0.05,0,
+2026-11-28,12:52,Dinner,stir-fried long bean with chicken fillet,77.7,g,75,11.0,0.6,20,0.5,0,豆角36g+雞柳41.7g
+2026-11-28,12:52,Lunch,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,\~150g cooked
+2026-11-28,12:52,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
+2026-11-28,09:15,Beverage,ucc instant coffee,350,ml,5,0,0,0,0,50,1.5 spoon; 117
+2026-11-28,09:15,Breakfast,quaker instant oatmeal,30,g,110,4.6,1.2,15,0.5,0,dry weight
+2026-11-28,09:15,Breakfast,black chia seed powder,1.7,g,14,0.5,0.2,17,0.1,0,1 coffee spoon
+2026-11-28,09:00,Breakfast,spinach dumpling with kale,180,g,232,1.6,0.8,30,0.0,0,陳記點心 羽衣甘藍菠菜粉果 1 pack 4件; label per 100g: 129kcal; protein 0.9g; total fat 1.4g; sat fat 0g
 
 2026-11-27,21:15,Snack,konjac glucomannan jelly,2,piece,8,0.1,0.05,5,0,0,
 2026-11-27,21:00,Snack,hoshi crispy anchovy fish snack,25,piece,65,5.8,0.6,30,0.15,0,estimated \~20-22g; label sat fat 0g
@@ -26,8 +166,8 @@ Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg
 2026-11-27,08:10,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
 2026-11-27,08:10,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
 
-salt candy x2
 2026-11-26,21:40,Snack,sansui tofu dessert,1,pack,217,7.0,1.5,100,1.05,0,350g; label per 100g: 62kcal; 2g protein; 1.5g total fat; 0.3g sat fat
+2026-11-26,21:00,Snack,salt and lemon candy,2,piece,26,0.0,0.0,5,0.0,0,約6.8g; label per 100g: 377kcal; protein 0.2g; total fat 0.2g; sat fat 0.1g
 2026-11-26,21:30,Snack,seasoned tuna fish snack,2,piece,9.5,1.0,0.2,5,0.0,0,
 2026-11-26,12:17,Beverage,black coffee with sugar,1,cup,15,0.1,0,5,0,40,齋啡+少糖
 2026-11-26,18:50,Dinner,boiled okra,51.3,g,17,1.1,0.3,22,0.05,0,
