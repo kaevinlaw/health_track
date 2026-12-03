@@ -1,4 +1,19 @@
 Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg,Saturated_Fat_g,Caffeine_mg,Notes
+2026-12-03,16:30,Snack,imuraya tofu dessert,200,g,124,4.0,0.6,50,0.6,0,label per 100g: 63kcal; protein 2.8g; total fat 1.7g; sat fat 0.2g; carbo 9.3g; sugar 8.1g; sodium 3.3mg
+2026-12-03,15:00,Snack,seasoned tuna fish snack,4,piece,9.5,1.0,0.2,5,0.0,0,
+2026-12-03,14:45,Lunch,boiled okra,77.2,g,xx,xx,xx,xx,xx,0,
+2026-12-03,14:45,Lunch,steamed chicken breast,132.3,g,xx,xx,xx,xx,xx,0,去皮
+2026-12-03,14:45,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
+2026-12-03,14:55,Lunch,garden chia seed wheat sandwich bread,90,g,206,10.8,0.8,25,0.45,0,2 pieces; label per 100g 229kcal; protein 12g; sat fat 0.5g
+2026-12-03,11:15,Snack,steamed sweet potato,96,g,82,1.5,0.4,26,0.1,0,
+2026-12-03,11:09,Snack,steamed sweet potato,83.7,g,72,1.3,0.3,23,0.1,0,
+2026-12-03,08:25,Breakfast,envy apple,270,g,133,1.0,0.3,12,0.1,0,whole weight; edible \~240g
+2026-12-03,08:00,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-03,08:00,Breakfast,quaker instant oatmeal,30,g,110,4.6,1.2,15,0.5,0,dry weight
+2026-12-03,08:00,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
+2026-12-03,08:00,Breakfast,banana,143.5,g,128,1.5,0.4,13,0.15,0,whole weight
+2026-12-03,17:05,Snack,almonds,10,g,60,2.2,0.8,26,0.4,0,10 pieces
+
 2026-12-02,21:23,Beverage,vita lemon tea,250,ml,108,0,0,0,0,0,label per 100ml: 43kcal; 0g fat; 0g sat fat; sugar 10.8g
 2026-12-02,18:55,Dinner,hairy gourd lean pork soup,2,bowl,70,4.5,0.4,25,0.5,0,節瓜瘦肉湯 連節瓜
 2026-12-02,18:55,Dinner,boiled okra,83,g,28,1.7,0.5,35,0.1,0,
@@ -279,7 +294,7 @@ Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg
 2026-11-22,12:55,Lunch,yuzu/salt lime yellowtail nigiri,2,piece,90,14.0,0.5,12,0.8,0,海鹽青檸鰤魚壽司x2
 2026-11-22,12:55,Lunch,tuna nigiri,2,piece,70,12.0,0.6,10,0.4,0,吞拿魚壽司x2
 2026-11-22,12:55,Lunch,sweet shrimp nigiri,2,piece,65,8.0,0.5,15,0.3,0,甜蝦壽司x2
-2026-11-22,12:55,Lunch,Genki Sushi Hyogo Oyster,1,piece,41,4.7,2.6,4,0.26,0,No official Genki Sushi HK nutrition data published for seasonal Hyogo Oyster; values estimated using USDA standard for 1 medium (50g) raw Pacific oyster with yuzu ponzu jelly."
+2026-11-22,12:55,Lunch,Genki Sushi Hyogo Oyster,1,piece,41,4.7,2.6,4,0.26,0,No official Genki Sushi HK nutrition data published for seasonal Hyogo Oyster; values estimated using USDA standard for 1 medium (50g) raw Pacific oyster with yuzu ponzu jelly.
 2026-11-22,12:00,Beverage,best of nature soy milk low sugar,500,ml,225,12.0,1.5,80,0.0,0,label per 100ml: 45kcal; protein 2.4g; total fat 1.5g; sat fat 0g
 2026-11-22,09:00,Breakfast,spinach dumpling with kale,180,g,232,1.6,0.8,30,0.0,0,陳記點心 羽衣甘藍菠菜粉果 1 pack 4件; label per 100g: 129kcal; protein 0.9g; total fat 1.4g; sat fat 0g
 2026-11-22,09:00,Breakfast,egg yolk,1,piece,55,2.7,0.5,22,1.6,0,

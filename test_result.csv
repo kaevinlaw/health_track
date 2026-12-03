@@ -1,4 +1,24 @@
 Date,Test_Category,Test_Name,Result,Unit,Reference_Range,Flag,Lab,Notes
+2026-11-18,Lipid,Total Cholesterol,4.0,mmol/L,<5.0,Normal,HA,ESC/EAS desirable
+2026-11-18,Lipid,LDL-C,1.6,mmol/L,<3.0,Normal,HA,excellent; far below target
+2026-11-18,Lipid,HDL-C,2.0,mmol/L,>1.0,Normal,HA,very high (protective)
+2026-11-18,Lipid,Non-HDL-C,2.0,mmol/L,<3.8,Normal,HA,excellent
+2026-11-18,Lipid,Triglycerides,1.0,mmol/L,<1.7,Normal,HA,
+
+2026-11-18,Electrolyte,Sodium,142,mmol/L,136-145,Normal,HA,
+2026-11-18,Electrolyte,Potassium,5.5,mmol/L,3.5-5.1,High,HA,Specimen collection time is more than 4 hrs. Potassium result may be unreliable. Suggest repeat.
+2026-11-18,Renal,Urea,7.5,mmol/L,2.8-7.2,Normal,HA,
+2026-11-18,Renal,Creatinine,102,umol/L,64-104,Normal,HA,
+2026-11-18,Protein,Total Protein,74,g/L,64-83,Normal,HA,
+2026-11-18,Protein,Albumin,42.0,g/L,35-52,Normal,HA,
+2026-11-18,Protein,Globulin,32,g/L,26-41,Normal,HA,
+2026-11-18,Liver,Total Bilirubin,7,umol/L,5-21,Normal,HA,
+2026-11-18,Liver,ALP,48,U/L,30-120,Normal,HA,
+2026-11-18,Liver,ALT,28,U/L,<50,Normal,HA,
+2026-11-18,Renal,eGFR (CKD-EPI),77,mL/min/1.73m2,>90,Low,HA,
+
+2026-11-18,Glucose,Fasting Glucose,5.1,mmol/L,<5.1,Borderline,HA,
+
 2026-08-22,Lipid,Total Cholesterol,6.2,mmol/L,<5.0,High,HA,ESC/EAS desirable
 2026-08-22,Lipid,LDL-C,3.8,mmol/L,<3.0,High,HA,ESC/EAS desirable;
 2026-08-22,Lipid,HDL-C,1.8,mmol/L,> 1.0,Normal,HA,
