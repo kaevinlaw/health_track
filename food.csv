@@ -1,22 +1,43 @@
 Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg,Saturated_Fat_g,Caffeine_mg,Notes
-2026-12-04,15:07,Lunch,envy apple,292.4,g,xx,xx,xx,xx,xx,0,whole weight;
-2026-12-04,14:30,Lunch,boiled okra,54.8,g,xx,xx,xx,xx,xx,0,
-2026-12-04,14:30,Lunch,steamed chicken thigh skinless boneless,94.5,g,xx,xx,xx,xx,xx,0,去皮去骨
+2026-12-04,21:15,Snack,kubomi uji matcha milk nama chocolate sable,0.5,piece,55.00,0.750,0.200,7.5,1.5,0.0,shared with kids; ate half (~11.5g of ~23g whole piece); sat fat estimated
+2026-12-04,21:00,Snack,yamaei goma monogatari fish sheet black sesame,20,piece,138,7.2,2.6,220,0.0,0,label per 100g: 346kcal; protein 18.2g; total fat 6.4g; sat fat 0g; sugar 16.6g; sodium 1575mg; \~2g/piece
+2026-12-04,21:00,Beverage,brown sugar ginger tea,100,g,372,0.0,0.0,0,0.0,0,label per 100g: 1556kJ (372kcal); protein 0g; total fat 0g; sat fat 0g; carbo 91.5g; sugar 86.6g
+2026-12-04,19:19,Dinner,boiled okra,89.3,g,30,1.9,0.5,38,0.1,0,
+2026-12-04,19:19,Dinner,tomato potato fish soup,1,bowl,45,3.0,0.3,20,0.3,0,蕃茄薯仔魚湯
+2026-12-04,19:19,Dinner,smoked duck breast,41.7,g,85,10.5,1.8,8,2.8,0,煙鴨胸
+2026-12-04,19:19,Dinner,stir-fried bell pepper,75.1,g,20,0.8,0.3,8,0.1,0,青紅椒
+2026-12-04,19:19,Dinner,chicken fillet skinless,74.6,g,95,18.5,0.5,8,0.6,0,雞柳去皮
+2026-12-04,19:19,Dinner,stir-fried potato,92.3,g,70,1.8,0.3,15,0.1,0,炒薯仔
+2026-12-04,19:19,Dinner,lettuce,90.3,g,14,1.2,0.4,25,0.05,0,
+2026-12-04,19:19,Dinner,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,\~150g cooked
+2026-12-04,15:07,Lunch,envy apple,292.4,g,144,1.1,0.3,13,0.1,0,whole weight
+2026-12-04,14:30,Lunch,boiled okra,54.8,g,18,1.1,0.3,23,0.05,0,
+2026-12-04,14:30,Lunch,steamed chicken thigh skinless boneless,94.5,g,155,28.5,1.5,10,1.2,0,去皮去骨
 2026-12-04,14:30,Lunch,maxims high protein bread,90,g,246,14.2,4.1,122,0.7,0,label per 100g: 273kcal; protein 15.8g; total fat 4.5g; sat fat 0.8g; trans fat 0g; carbs 42.4g; sugars 5.4g; sodium 596mg; iron & calcium estimated
-2026-12-04,12:13,Snack,edamame,53,g,xx,xx,xx,xx,xx,0,
+2026-12-04,12:13,Snack,edamame,53,g,64,6.2,1.0,34,0.4,0,
 2026-12-04,12:13,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
-2026-12-04,11:15,Snack,edamame,33.2,g,xx,xx,xx,xx,xx,0,
+2026-12-04,11:15,Snack,edamame,33.2,g,40,3.9,0.6,21,0.25,0,
 2026-12-04,09:15,Beverage,top soya organic extra rich soymilk no sugar,480,ml,196.8,18.24,1.44,48,1.44,0,label per 100ml: 41kcal; 3.8g protein; 2.0g total fat; 0.3g sat fat; 0.5g sugar
 2026-12-04,08:40,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
 2026-12-04,08:40,Breakfast,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
 2026-12-04,08:40,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
-2026-12-04,08:40,Breakfast,banana,123.8,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-04,08:40,Breakfast,banana,123.8,g,110,1.3,0.3,12,0.1,0,whole weight
 2026-12-04,08:40,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
 
+2026-12-03,21:00,Snack,yamaei goma monogatari fish sheet black sesame,20,piece,138,7.2,2.6,220,0.0,0,label per 100g: 346kcal; protein 18.2g; total fat 6.4g; sat fat 0g; sugar 16.6g; sodium 1575mg; \~2g/piece
+2026-12-03,19:30,Dinner,tomato potato fish soup,1,bowl,45,3.0,0.3,20,0.3,0,蕃茄薯仔魚湯
+2026-12-03,19:00,Dinner,tomato from soup,129,g,xx,xx,xx,xx,xx,0,煲湯蕃茄
+2026-12-03,19:00,Dinner,hairy gourd lean pork chicken feet soup,1,bowl,40,2.75,0.25,15,0.3,0,節瓜瘦肉雞腳湯 一碗
+2026-12-03,19:00,Dinner,tofu steamed egg,89.9,g,95,9.5,0.9,40,1.8,0,50:50 豆腐：水蛋
+2026-12-03,19:00,Dinner,steamed chicken skinless boneless,80.2,g,132,24.5,0.5,8,0.7,0,去骨去皮
+2026-12-03,19:00,Dinner,boiled choi sum,109.6,g,23,2.5,1.0,88,0.1,0,
+2026-12-03,19:00,Dinner,boiled okra,95.1,g,32,2.0,0.6,40,0.1,0,
+2026-12-03,19:00,Dinner,pan-fried salmon fin no skin no oil,17,g,35,4.5,0.8,5,0.9,0,煎三文魚鰭 無食皮同油
+2026-12-03,19:00,Dinner,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,\~150g cooked
 2026-12-03,16:30,Snack,imuraya tofu dessert,200,g,124,4.0,0.6,50,0.6,0,label per 100g: 63kcal; protein 2.8g; total fat 1.7g; sat fat 0.2g; carbo 9.3g; sugar 8.1g; sodium 3.3mg
 2026-12-03,15:00,Snack,seasoned tuna fish snack,4,piece,9.5,1.0,0.2,5,0.0,0,
-2026-12-03,14:45,Lunch,boiled okra,77.2,g,xx,xx,xx,xx,xx,0,
-2026-12-03,14:45,Lunch,steamed chicken breast,132.3,g,xx,xx,xx,xx,xx,0,去皮
+2026-12-03,14:45,Lunch,boiled okra,77.2,g,26,1.6,0.5,33,0.1,0,
+2026-12-03,14:45,Lunch,steamed chicken breast,132.3,g,145,30.5,0.6,10,0.9,0,去皮
 2026-12-03,14:45,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
 2026-12-03,14:55,Lunch,garden chia seed wheat sandwich bread,90,g,206,10.8,0.8,25,0.45,0,2 pieces; label per 100g 229kcal; protein 12g; sat fat 0.5g
 2026-12-03,11:15,Snack,steamed sweet potato,96,g,82,1.5,0.4,26,0.1,0,
@@ -28,6 +49,7 @@ Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg
 2026-12-03,08:00,Breakfast,banana,143.5,g,128,1.5,0.4,13,0.15,0,whole weight
 2026-12-03,17:05,Snack,almonds,10,g,60,2.2,0.8,26,0.4,0,10 pieces
 
+2026-12-02,21:30,Snack,yamaei goma monogatari fish sheet black sesame,20,piece,138,7.2,2.6,220,0.0,0,label per 100g: 346kcal; protein 18.2g; total fat 6.4g; sat fat 0g; sugar 16.6g; sodium 1575mg; \~2g/piece
 2026-12-02,21:23,Beverage,vita lemon tea,250,ml,108,0,0,0,0,0,label per 100ml: 43kcal; 0g fat; 0g sat fat; sugar 10.8g
 2026-12-02,18:55,Dinner,hairy gourd lean pork soup,2,bowl,70,4.5,0.4,25,0.5,0,節瓜瘦肉湯 連節瓜
 2026-12-02,18:55,Dinner,boiled okra,83,g,28,1.7,0.5,35,0.1,0,
