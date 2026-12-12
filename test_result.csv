@@ -1,4 +1,6 @@
 Date,Test_Category,Test_Name,Result,Unit,Reference_Range,Flag,Lab,Notes
+2026-11-26,Electrolyte,Potassium,4.6,mmol/L,3.5-5.1,Normal,HA,
+
 2026-11-18,Lipid,Total Cholesterol,4.0,mmol/L,<5.0,Normal,HA,ESC/EAS desirable
 2026-11-18,Lipid,LDL-C,1.6,mmol/L,<3.0,Normal,HA,excellent; far below target
 2026-11-18,Lipid,HDL-C,2.0,mmol/L,>1.0,Normal,HA,very high (protective)
