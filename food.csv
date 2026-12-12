@@ -1,52 +1,63 @@
 Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg,Saturated_Fat_g,Caffeine_mg,Notes
-1211
-1707 257g envy
-1513 brown sugar
-eda 89.3-22.2
-
-1428 114-47.6 okra
-jap chick pepper bake 180g
-sweet potato 126.6g
-
-1138 2bf
-1119 110g sweat potato
-0830 5 almond 480ml rich top soya 3bf 40g
-apple 215g (regular chinese fuji)
+2026-12-12,10:00,Breakfast,corn from soup,150,g,xx,xx,xx,xx,xx,0,weighted edible part only
+2026-12-12,10:00,Breakfast,corn from soup,200,g,174,5.1,0.8,6,0.5,0,weighted edible part only
+2026-12-12,08:00,Breakfast,spinach dumpling with kale,180,g,232,1.6,0.8,30,0.0,0,陳記點心 羽衣甘藍菠菜粉果 1 pack 4件; label per 100g: 129kcal; protein 0.9g; total fat 1.4g; sat fat 0g
+2026-12-12,08:00,Beverage,instant coffee,350,ml,5,0,0,0,0,50,ucc 114 1.5 spoon
 
 
-12-10
-1542 candy x2
-1532 2 bean non-filter
-1430 188.8-55.5 chick
-okra 108- 48.4
-potato 233-53g
+2026-12-11,22:00,Snack,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-11,20:45,Snack,seasoned tuna fish snack,2,piece,9.5,1.0,0.2,5,0.0,0,
+2026-12-11,20:45,Snack,konjac glucomannan jelly,2,piece,8,0.1,0.05,5,0,0,
+dinner
 
-1040 5 almond normal calci
-1040 3bf 30g oat
+2026-12-11,17:07,Snack,envy apple,257,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-11,15:13,Beverage,brown sugar ginger tea,100,g,372,0.0,0.0,0,0.0,0,label per 100g: 1556kJ (372kcal); protein 0g; total fat 0g; sat fat 0g; carbo 91.5g; sugar 86.6g
+2026-12-11,17:00,Snack,edamame,61.7,g,xx,xx,xx,xx,xx,0,
+2026-12-11,14:30,Lunch,boiled okra,66.4,g,xx,xx,xx,xx,xx,0,
+2026-12-11,14:28,Lunch,baked chicken with pepper,180,g,xx,xx,xx,xx,xx,0,黑椒焗若雞;
+2026-12-11,14:28,Lunch,steamed sweet potato,126.6,g,xx,xx,xx,xx,xx,0,
+2026-12-11,08:30,Snack,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-11,08:30,Beverage,americano,450,ml,5,0,0,0,0,50,2 beans; filtered
+2026-12-11,08:30,Breakfast,steamed sweet potato,110,g,xx,xx,xx,xx,xx,0,
+2026-12-11,08:30,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-11,08:30,Beverage,top soya organic extra rich soymilk no sugar,480,ml,xx,xx,xx,xx,xx,0,label per 100ml: 41kcal; 3.8g protein; 2.0g total fat; 0.3g sat fat; 0.5g sugar
+2026-12-11,08:30,Breakfast,chinese fuji apple,215,g,xx,xx,xx,xx,xx,0,whole weight
 
-0800 5 almond normal calci
-0820 3bf chia 40g oat
+2026-12-10,20:45,Snack,konjac glucomannan jelly,2,piece,8,0.1,0.05,5,0,0,
+dinner
 
-season x5
+2026-12-10,15:42,Snack,salt and lemon candy,2,piece,26,0.0,0.0,5,0.0,0,約6.8g; label per 100g: 377kcal; protein 0.2g; total fat 0.2g; sat fat 0.1g
+2026-12-10,14:32,Beverage,americano,450,ml,5,0,0,0,0,50,2 beans; filtered
+2026-12-10,14:30,Lunch,steamed garlic chicken breast skinless,133.3,g,xx,xx,xx,xx,xx,0,去皮
+2026-12-10,14:30,Lunch,boiled okra,59.7,g,xx,xx,xx,xx,xx,0,
+2026-12-10,14:30,Lunch,steamed sweet potato,180,g,xx,xx,xx,xx,xx,0,
 
+2026-12-10,10:40,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-10,10:40,Snack,quaker instant oatmeal,30,g,110,4.6,1.2,15,0.5,0,dry weight
 
---
+0800 normal calci
+2026-12-10,08:00,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-10,08:20,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
+2026-12-10,08:20,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-10,08:20,Snack,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-10,06:00,Snack,seasoned tuna fish snack,5,piece,xx,xx,xx,xx,xx,0,
+
 12-09
-snack after Dinner
-choco x1
-salt candy x1
-
+choco x1 snack after Dinner
+2026-12-09,21:00,Snack,salt and lemon candy,1,piece,13,0.0,0.0,2.5,0.0,0,label per 100g: 377kcal; protein 0.2g; total fat 0.2g; sat fat 0.1g
 
 dinner
-14xx walnut bread 239-54.8 = 184.2
-banana x2
-
-1226 164.6g banana
-1200 3bf oat 40
-
-720 5 almond 76.7 okra 3bf 40oat
-garlic chicken 270-58.7
-0912 vita hi protein soy
+2026-12-09,18:30,Snack,banana,150,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-09,15:30,Snack,banana,150,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-09,14:00,Lunch,organic cereal bread with walnut,184.2,g,xx,xx,xx,xx,xx,0,label per 100g: 335kcal; protein 8.9g; total fat 13.1g; sat fat 1.2g
+2026-12-09,12:00,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-09,12:00,Snack,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-09,09:12,Beverage,vitasoy calci plus high protein soya milk,250,ml,112,10.0,0.4,425,0.75,0,label per 100ml: 45kcal; protein 4g; total fat 1.6g; sat fat 0.3; trans fat 0g; cholesterol 0mg;
+2026-12-09,07:20,Breakfast,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-09,07:20,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
+2026-12-09,07:20,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-09,07:20,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-09,07:20,Breakfast,steamed garlic chicken breast skinless,211.3,g,xx,xx,xx,xx,xx,0,去皮
 --
 
 2026-12-08,14:27,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
@@ -62,14 +73,11 @@ garlic chicken 270-58.7
 2026-12-08,08:21,Lunch,banana,121.1,g,xx,xx,xx,xx,xx,0,whole weight
 2026-12-08,08:56,Breakfast,steamed sweet potato,111.3,g,xx,xx,xx,xx,xx,0,
 
---
-12-07
-hoshi
-goma
-jelly x2
-tofu x2 (japa)
+2026-12-07,21:30,Snack,imuraya tofu dessert,400,g,248,8.0,1.2,100,0.8,0,label per 100g: 63kcal; protein 2.8g; total fat 1.7g; sat fat 0.2g; carbo 9.3g; sugar 8.1g; sodium 3.3mg
+2026-12-07,21:00,Snack,hoshi crispy anchovy fish snack,15,piece,52,7.5,0.5,120,0.0,0,estimated \~22-25g
+2026-12-07,21:00,Snack,minced fish sesame mix (goma MIX),25.6,g,90,4.7,0.4,40,1.6,0,20 sticks; 5pcs=6.4g → 20pcs≈25.6g; label per 100g sat fat 1.4g
+2026-12-07,20:30,Snack,konjac glucomannan jelly,2,piece,8,0.1,0.05,5,0,0,
 dinner
-2026-12-07,xx:xx,Snack,imuraya tofu dessert,400,g,248,8.0,1.2,100,0.8,0,label per 100g: 63kcal; protein 2.8g; total fat 1.7g; sat fat 0.2g; carbo 9.3g; sugar 8.1g; sodium 3.3mg
 
 2026-12-07,16:40,Beverage,pear apple water,430,ml,xx,xx,xx,xx,xx,0,雪梨蘋果水
 2026-12-07,14:45,Beverage,americano,450,ml,5,0,0,0,0,25,1 beans; filtered
