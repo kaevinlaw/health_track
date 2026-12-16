@@ -1,11 +1,27 @@
 Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg,Saturated_Fat_g,Caffeine_mg,Notes
+1216
+1615 sansui 350
+
+1500 coke zero
+1417 274-94 pepper chick
+okra 95.4-46.7
+3x chia bread
+
+1210 1/2 pcs stroopwafel
+2x season
+3bf
+
+1050 148g ban
+0755 5 almond 3bf chia 40 oat
+envy 235
+
 2026-12-15,12:20,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
-2026-12-15,12:15,lunch,banana,155,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-15,12:15,Lunch,banana,155,g,138,1.7,0.4,16,0.1,0,whole weight
 2026-12-15,12:05,Lunch,garden chia seed wheat sandwich bread,45,g,103,5.4,0.4,12.5,0.225,0,1 pieces; label per 100g 229kcal; protein 12g; total fat 2.9g; sat fat 0.5g; trans fat 0g; carbo 38.6g; dietary fibre 7.1g; sugar 0.7g; sodium 229mg; cholesterol 0mg
-2026-12-15,10:40,Snack,banana,155,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-15,10:40,Snack,banana,155,g,138,1.7,0.4,16,0.1,0,whole weight
 2026-12-15,10:40,Snack,garden chia seed wheat sandwich bread,90,g,206,10.8,0.8,25,0.45,0,2 pieces; label per 100g 229kcal; protein 12g; sat fat 0.5g
-2026-12-15,07:10,Breakfast,steamed garlic chicken breast skinless,144.8,g,xx,xx,xx,xx,xx,0,去皮
-2026-12-15,07:10,Breakfast,boiled okra,50.3,g,xx,xx,xx,xx,xx,0,
+2026-12-15,07:10,Breakfast,steamed garlic chicken breast skinless,144.8,g,159,32.6,0.9,25,1.0,0,去皮; \~110kcal/100g
+2026-12-15,07:10,Breakfast,boiled okra,50.3,g,17,1.0,0.3,21,0.05,0,
 2026-12-15,07:10,Snack,almonds,10,g,60,2.2,0.8,26,0.4,0,10 pieces
 2026-12-15,07:10,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
 2026-12-15,07:10,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
@@ -15,8 +31,7 @@ Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg
 2026-12-14,21:45,Snack,seasoned tuna fish snack,2,piece,9.5,1.0,0.2,5,0.0,0,
 2026-12-14,21:42,Beverage,carlsberg 0.0 non-alcoholic beer,1,can,60,0,0,0,0,0,
 2026-12-14,21:38,Snack,yamato-ya coffee chocolate sand,0.5,piece,51,0.65,0.2,5,1.4,0,label per piece 102kcal; protein 1.3g; fat 6.2g; 估算sat fat \~2.8g
-2026-12-14,20:41,Snack,rice cracker with peanuts,1,pack,xx,xx,xx,xx,xx,0,柿種花生 20g per pack; label per 100g: 564kcal; protein 19.3g; total fat 36.9g; sat fat 0g; trans fat 0g; carbohydrates 38.6g; sugars 2.1g; sodium 468mg
-
+2026-12-14,20:41,Snack,rice cracker with peanuts,1,pack,113,3.9,7.4,7.7,0.0,0,柿種花生 20g; label per 100g sat fat 0g
 2026-12-14,19:00,Dinner,corn carrot watercress soup,2,bowl,50,2.5,0.3,20,0.3,0,粟米蘿蔔西洋菜湯
 2026-12-14,19:00,Dinner,boiled okra,77.3,g,26,1.5,0.4,32,0.1,0,
 2026-12-14,19:00,Dinner,pan-fried chicken steak,65.9,g,85,16.0,0.6,20,0.7,0,去皮
@@ -27,23 +42,21 @@ Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg
 2026-12-14,19:00,Dinner,marinated egg half,29.9,g,45,4.0,0.8,20,1.2,0,滷水蛋半隻
 2026-12-14,19:00,Dinner,pork from soup with cartilage,47.5,g,85,12.0,1.5,15,2.0,0,煲湯豬肉連軟骨
 2026-12-14,19:00,Dinner,steamed white rice,1.5,bowl,255,5.3,0.5,12,0.15,0,
-
 2026-12-14,16:21,Snack,sansui tofu dessert,1,pack,217,7.0,1.5,100,1.05,0,350g; label per 100g: 62kcal; 2g protein; 1.5g total fat; 0.3g sat fat
 2026-12-14,15:00,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
-2026-12-14,14:30,Lunch,baked chicken with pepper,180,g,xx,xx,xx,xx,xx,0,no skin
-2026-12-14,14:30,Lunch,boiled okra,75,g,xx,xx,xx,xx,xx,0,
-2026-12-14,14:30,Lunch,garden tri-color quinoa sandwich bread with pumpkin seed,2,pcs,xx,xx,xx,xx,xx,0,2 pcs; label per serving (1 pcs): 126kcal; protein 5.2g; total fat 2.6g; sat fat 0.4g; trans fat 0g; carbo 20.4g; sugar 3.0g sodium 149mg; cholesterol 0mg
-
+2026-12-14,14:30,Lunch,baked chicken with pepper,180,g,198,40.5,1.1,20,1.4,0,no skin
+2026-12-14,14:30,Lunch,boiled okra,75,g,25,1.5,0.4,31,0.1,0,
+2026-12-14,14:30,Lunch,garden tri-color quinoa sandwich bread with pumpkin seed,2,pcs,252,10.4,0.8,41,0.8,0,2 pcs; label per pcs 126kcal / sat fat 0.4g
 2026-12-14,14:30,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
-2026-12-14,11:20,Snack,banana,164,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-14,11:20,Snack,banana,164,g,146,1.8,0.4,17,0.1,0,whole weight
 2026-12-14,08:05,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
 2026-12-14,08:05,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
 2026-12-14,08:05,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
 2026-12-14,08:05,Breakfast,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
 2026-12-14,08:05,Beverage,top soya organic extra rich soymilk no sugar,480,ml,196.8,18.24,1.44,48,1.44,0,label per 100ml: 41kcal; 3.8g protein; 2.0g total fat; 0.3g sat fat; 0.5g sugar
-2026-12-14,08:05,Breakfast,envy apple,248,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-14,08:05,Breakfast,envy apple,248,g,122,1.0,0.3,12,0.1,0,whole weight; edible \~210g
 
-2026-12-13,22:00,Snack,envy apple,260,g,xx,xx,xx,xx,xx,0,whole weight
+2026-12-13,22:00,Snack,envy apple,260,g,128,1.0,0.3,12,0.1,0,whole weight
 2026-12-13,19:00,Beverage,sapporo premium beer,500,ml,210,1.5,0,15,0,0,approx 4.2% ABV; \~42kcal/100ml
 2026-12-13,18:50,Dinner,watercress pork soup liquid only,2,bowl,40,2.0,0.3,15,0.4,0,西洋菜有豬肉湯; 只飲湯
 2026-12-13,18:50,Dinner,stir-fried pea shoots with cashew,0.5,bowl,55,3.0,1.0,25,0.8,0,豆苗炒腰果; 約半碗+2-3粒腰果
@@ -54,24 +67,21 @@ Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg
 2026-12-13,18:50,Dinner,bitter melon stuffed with fish paste,1,piece,45,5.0,0.8,20,0.6,0,苦瓜鑲魚肉
 2026-12-13,18:50,Dinner,steamed white rice,0.5,bowl,85,1.8,0.2,4,0.05,0,
 2026-12-13,18:50,Dinner,abalone,1,piece,50,8.0,0.3,25,0.2,0,鮑魚1隻
-
-2026-12-13,17:08,Snack,rice cracker with peanuts,1,pack,xx,xx,xx,xx,xx,0,柿種花生 20g per pack; label per 100g: 564kcal; protein 19.3g; total fat 36.9g; sat fat 0g; trans fat 0g; carbohydrates 38.6g; sugars 2.1g; sodium 468mg
-2026-12-13,12:34,Lunch,boiled okra,56.2g,xx,xx,xx,xx,xx,0,
-2026-12-13,12:34,Lunch,boiled okra,76.9,g,xx,xx,xx,xx,xx,0,
-2026-12-13,12:34,Lunch,pepper pork bone soup noodle,1,serving,xx,xx,xx,xx,xx,0,永樂粉麵廠胡椒豬骨湯麵; label per serving: 162 kcal; protein 11g; total fat 1.8g; sat fat 0/.5g; trans fat 0g; carbohydrates 27g; sugars 1.2g; sodium 322mg
-2026-12-13,12:34,Lunch,boiled choi sum,50,g,xx,xx,xx,xx,xx,0,
-2026-12-13,12:34,Lunch,spinach black fungus and chicken dumpling,xx,g,xx,xx,xx,xx,xx,0,eat 4pcs; 12 pcs per pack 200g；label per 100g: 149kcal; protein 7.5g; total fat 6.2g; sat fat 1.6g; trans fat 0g; carbohydrates 15.8g; sugars 3.5g; sodium 625mg
-
+2026-12-13,17:08,Snack,rice cracker with peanuts,1,pack,113,3.9,7.4,7.7,0.0,0,柿種花生 20g; label sat fat 0g
+2026-12-13,12:34,Lunch,boiled okra,56.2,g,19,1.1,0.3,23,0.05,0,
+2026-12-13,12:34,Lunch,pepper pork bone soup noodle,1,serving,162,11.0,1.8,27,0.5,0,永樂粉麵廠; label sat fat 0.5g
+2026-12-13,12:34,Lunch,boiled choi sum,50,g,8,0.8,0.2,25,0.0,0,
+2026-12-13,12:34,Lunch,spinach black fungus and chicken dumpling,67,g,100,5.0,4.1,11,1.1,0,eat 4pcs; \~16.7g/pc; label sat fat 1.6g/100g
 2026-12-13,12:34,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
 2026-12-13,12:34,Beverage,ucc instant coffee,350,ml,5,0,0,0,0,50,1.5 spoon; 117
+2026-12-13,11:30,Snack,envy apple,260,g,128,1.0,0.3,12,0.1,0,whole weight
 2026-12-13,11:20,Snack,almonds,10,g,60,2.2,0.8,26,0.4,0,10 pieces
 2026-12-13,11:20,Snack,konjac glucomannan jelly,1,piece,10,0.1,0.0,5,0.0,0,
-2026-12-13,11:30,Snack,envy apple,260,g,xx,xx,xx,xx,xx,0,whole weight
 2026-12-13,09:00,Breakfast,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
 2026-12-13,09:00,Breakfast,quaker instant oatmeal,30,g,110,4.6,1.2,15,0.5,0,dry weight
-2026-12-13,09:00,Breakfast,edamame,80,g,xx,xx,xx,xx,xx,0,
 2026-12-13,09:00,Beverage,ucc instant coffee,350,ml,5,0,0,0,0,50,1.5 spoon; 117
-2026-12-13,09:00,Breakfast,steamed sweet potato,134,g,xx,xx,xx,xx,xx,0,
+2026-12-13,09:00,Breakfast,edamame,80,g,97,9.4,1.7,52,0.6,0,
+2026-12-13,09:00,Breakfast,steamed sweet potato,134,g,115,2.1,0.4,36,0.1,0,
 
 2026-12-12,21:30,Snack,seasoned tuna fish snack,2,piece,9.5,1.0,0.2,5,0.0,0,
 2026-12-12,19:23,Dinner,boiled okra,76.9,g,26,1.5,0.4,32,0.1,0,
