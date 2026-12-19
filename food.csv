@@ -1,18 +1,46 @@
 Date,Time,Category,Item,Quantity,Unit,Calories_kcal,Protein_g,Iron_mg,Calcium_mg,Saturated_Fat_g,Caffeine_mg,Notes
-1218
-0927 3b nof
-0950 almond 5
 
-0745 3bf oat 40
-apple 250g
+2026-12-18,22:17,Beverage,brown sugar ginger tea,100,g,372,0.0,0.0,0,0.0,0,label per 100g: 1556kJ (372kcal); protein 0g; total fat 0g; sat fat 0g; carbo 91.5g; sugar 86.6g
+2026-12-18,21:47,Snack,rice cracker with peanuts,1,pack,113,3.9,7.4,7.7,0.0,0,柿種花生 20g; label per 100g sat fat 0g
+2026-12-18,21:45,Snack,premier food crispy bombay duck,25,g,130.5,11.1,0.9,100,0.1,0,尚品鹽酥九肚魚 0.5 pack; label per 50g: 261kcal; protein 22.1g; total fat 15.9g; sat fat 0.2g; trans fat 0g; carbs 7.4g; sugars 5.2g; sodium 475mg
+2026-12-18,20:50,Snack,envy apple,250,g,122,1.0,0.3,12,0.1,0,whole weight; edible \~210g
+2026-12-18,19:00,Dinner,lean australian grain-fed beef,72.5,g,134,19.6,1.8,9,2.3,0,澳洲穀飼牛(瘦)
+2026-12-18,19:00,Dinner,bitter melon scrambled egg,59.2,g,65,4.1,0.7,21,1.3,0,苦瓜炒蛋; 見圖約50:50
+2026-12-18,19:00,Dinner,ham mushroom scrambled egg,60.4,g,82,6.3,0.8,24,1.8,0,火腿蘑菇炒蛋
+2026-12-18,19:00,Dinner,boiled choi sum,70.2,g,11,1.1,0.3,35,0.04,0,菜心
+2026-12-18,19:00,Dinner,stir-fried cucumber with glass noodles,157.6,g,171,2.0,0.7,26,0.4,0,青瓜炒粉絲(無食肉); 97.6g+碗面估計~60g (粉絲~120g+青瓜~38g+少量蝦米)
+2026-12-18,19:00,Dinner,tomato fish soup,1,bowl,40,3.0,0.3,20,0.3,0,蕃茄魚湯 1碗; 只飲湯
+2026-12-18,19:00,Dinner,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,白飯
+2026-12-18,19:00,Beverage,vitasoy calci plus plant sterol soya milk,250,ml,115,5.0,0.5,300,1.25,0,2.0g plant sterol
+2026-12-18,12:21,Lunch,bbq chicken mid-wing,2,piece,190,15.0,0.8,12,3.6,0,雞翼x2; company xmas party BBQ 12:21-15:45; 有皮
+2026-12-18,12:21,Lunch,smoked duck breast,1,piece,55,4.5,0.6,3,1.3,0,煙鴨胸1塊 (~25g); 連薄皮脂肪
+2026-12-18,12:21,Lunch,grilled abalone,2,piece,60,9.0,1.6,16,0.2,0,燒鮑魚x2 (~50g肉)
+2026-12-18,12:21,Lunch,grilled scallop,2,piece,55,10.0,0.3,5,0.1,0,燒扇貝x2 (~50g肉)
+2026-12-18,12:21,Lunch,garlic baguette bread,2,piece,210,4.6,1.4,30,1.0,0,蒜蓉包x2 (~25g/片 + 植物油蒜蓉; 無牛油)
+2026-12-18,12:21,Lunch,grilled australian wagyu m5 ribeye,65,g,202,15.0,1.4,6,6.8,0,澳洲和牛M5肉眼x2塊 (見包裝); 估計熟重~65g; 帶肥邊
+2026-12-18,12:21,Lunch,grilled lobster half,40,g,44,8.2,0.2,24,0.2,0,燒龍蝦半隻; 估計淨肉~40g
+2026-12-18,12:21,Lunch,grilled clams,2,piece,22,3.8,0.4,14,0.05,0,燒蜆x2 (見圖; 如無食可刪除此行); 估計淨肉~15g
+2026-12-18,12:21,Beverage,suntory strong zero double lemon,335,ml,181,0,0,0,0,0,Suntory -196°C Strong Zero Double Lemon 9% ABV; 54kcal/100ml (如為標準350ml罐約189kcal)
+2026-12-18,12:21,Lunch,grilled us beef steak,45,g,112,11.7,1.1,5,2.7,0,美國牛扒3小塊; 估計熟重~45g (見圖約12g+20g+13g)
+2026-12-18,12:21,Beverage,suntory kaku highball,335,ml,161,0,0,0,0,0,Suntory 角ハイボール 7% ABV; ~48kcal/100ml (如為標準350ml罐約168kcal)
+2026-12-18,09:27,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans
+2026-12-18,09:50,Snack,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-18,07:45,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
+2026-12-18,07:45,Breakfast,black chia seed powder,3,g,24,0.8,0.4,30,0.2,0,1 coffee spoon
+2026-12-18,07:45,Breakfast,quaker instant oatmeal,40,g,147,6.1,1.6,20,0.7,0,dry weight; label per 100g 367kcal; protein 15.2g; sat fat 1.7g
+2026-12-18,07:45,Breakfast,envy apple,250,g,122,1.0,0.3,12,0.1,0,whole weight; edible \~210g
 
-
-1505 5 almond brown
-1426
-eda 94-22.2
-garlic chick 322-154g
-morning toast x2
-
+2026-12-17,19:00,Dinner,hairy gourd lean pork soup,2,bowl,55,3.0,0.3,20,0.4,0,節瓜瘦肉湯 連節瓜
+2026-12-17,19:00,Dinner,pan-fried salmon,63.6,g,132,14.4,2.0,20,2.8,0,煎三文魚去皮
+2026-12-17,19:00,Dinner,stir-fried potato with chicken fillet,137.8,g,158,26.2,1.0,26,0.9,0,薯仔雞柳去皮; 見圖雞柳約佔75%、薯仔約25%
+2026-12-17,19:00,Dinner,lettuce,118.5,g,18,1.4,0.3,28,0.06,0,生菜
+2026-12-17,19:00,Dinner,minced pork steamed egg,97.5,g,132,14.1,1.1,31,2.9,0,豬肉蒸水蛋; 見圖肉碎比例較高 (~45%肉碎+55%水蛋)
+2026-12-17,19:00,Dinner,steamed white rice,1,bowl,170,3.5,0.3,8,0.1,0,
+2026-12-17,15:05,Snack,almonds,5,g,30,1.1,0.4,13,0.2,0,5 pieces
+2026-12-17,15:05,Beverage,brown sugar ginger tea,100,g,372,0.0,0.0,0,0.0,0,label per 100g: 1556kJ (372kcal); protein 0g; total fat 0g; sat fat 0g; carbo 91.5g; sugar 86.6g
+2026-12-17,14:26,Lunch,edamame,71.8,g,xx,xx,xx,xx,xx,0,
+2026-12-17,07:20,Breakfast,steamed garlic chicken breast skinless,168,g,xx,xx,xx,xx,xx,0,去皮
+2026-12-17,14:26,Snack,quinoa & germ morning toast,90,g,239,9.1,0.7,20,0.7,0,2 piece; label per 100g: 265kcal; protein 10.1g; total fat 4.9g; sat fat 0.79g
 2026-12-17,10:59,Snack,stroopwafel,1/2,piece,70,0.7,0.2,8,1.6,0,
 2026-12-17,10:59,Beverage,americano,450,ml,5,0,0,0,0,75,3 beans; filtered
 2026-12-17,10:50,Snack,banana,162.6,g,143,1.8,0.5,16,0.1,0,whole weight; edible \~145g
